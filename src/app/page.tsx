@@ -367,8 +367,8 @@ export default function Home() {
                 image: "/support.jpg",
                 link: "/services/owner-support"
               },
-              {
-                title: "Owner Consultation",
+                {
+                  title: "Owner Consultation",
                 description: "Strategic advice, market analysis, and performance optimization to help you make smarter acquisition and asset-management decisions.",
                 image: "/consultation.jpg",
                 link: "/services/consultation"

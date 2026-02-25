@@ -13,7 +13,7 @@ export default function ResidentialService() {
       <Header />
 
       {/* Service Hero */}
-      <section className="relative pt-20 lg:pt-32 pb-32 overflow-hidden">
+      <section className="relative pt-28 lg:pt-32 pb-32 overflow-hidden">
         <div className="absolute inset-0">
           <Image
             src="/residential.jpg"
