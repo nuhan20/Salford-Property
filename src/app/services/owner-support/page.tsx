@@ -2,6 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { ArrowRight, Check, Users, FileText, BarChart3, Phone, Shield } from "lucide-react";
@@ -12,8 +13,17 @@ export default function OwnerSupportService() {
       <Header />
 
       {/* Service Hero */}
-      <section className="relative pt-20 lg:pt-32 pb-32 overflow-hidden bg-gradient-to-br from-gray-900 via-gray-800 to-black">
+      <section className="relative pt-20 lg:pt-32 pb-32 overflow-hidden">
         <div className="absolute inset-0">
+          <Image
+            src="/support.jpg"
+            alt="Owner Support"
+            fill
+            className="object-cover"
+            priority
+            unoptimized
+          />
+          <div className="absolute inset-0 bg-gradient-to-br from-black/85 via-black/75 to-black/60" />
           <div className="absolute -top-16 right-10 w-72 h-72 rounded-full bg-[#fd6801]/25 blur-3xl opacity-80 pointer-events-none" />
           <div className="absolute bottom-0 left-0 w-[28rem] h-40 bg-gradient-to-r from-[#fd6801]/35 to-transparent blur-2xl opacity-70 pointer-events-none" />
         </div>
